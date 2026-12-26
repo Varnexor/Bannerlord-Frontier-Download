@@ -1,0 +1,5 @@
+The new launcher is here!
+
+Press Play. The launcher gets the newest version, checks your files and opens everything.
+
+This is an alpha. Things will break. If something goes wrong, press Logs, write what you did, and send us the file.
