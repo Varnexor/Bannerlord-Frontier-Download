@@ -1,7 +1,7 @@
 # Bannerlord Frontier downloads
 
 Frontier is a free, unofficial mod for Mount & Blade II: Bannerlord, with many players in one campaign world.
-It is a very early alpha. It is not made or supported by TaleWorlds. You need your own copy of the game, version 1.5.7.
+It is a very early alpha. It is not made or supported by TaleWorlds. You need your own copy of the game, version 1.5.8.
 
 ## Install
 
