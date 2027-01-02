@@ -1,5 +1,7 @@
-The new launcher is here!
+Crash reports
 
-Press Play. The launcher gets the newest version, checks your files and opens everything.
+If the game crashes, the launcher can send us a report by itself. It asks you first, and only one time.
+
+In Settings you can choose Main or Beta. Beta gets every new version first, and it has its own characters.
 
 This is an alpha. Things will break. If something goes wrong, press Logs, write what you did, and send us the file.
