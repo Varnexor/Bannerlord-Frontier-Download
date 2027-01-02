@@ -1,0 +1,4 @@
+FRONTIER-SERVERS 1
+# Our own servers, one on each line: name, then address and port. Example:
+# Europe Server play.example.com:7300
+# The player sees them behind "Choose Server" in the game's main menu.

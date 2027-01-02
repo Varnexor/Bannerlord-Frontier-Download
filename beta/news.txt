@@ -1,0 +1,5 @@
+Main alpha and Beta alpha
+
+In Settings you can choose Main or Beta. Beta gets every new version first, and it has its own characters.
+
+This is an alpha. Things will break. If something goes wrong, press Logs, write what you did, and send us the file.
