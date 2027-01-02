@@ -1,4 +1,6 @@
-Main alpha and Beta alpha
+Crash reports
+
+If the game crashes, the launcher can send us a report by itself. It asks you first, and only one time.
 
 In Settings you can choose Main or Beta. Beta gets every new version first, and it has its own characters.
 
