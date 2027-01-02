@@ -1,6 +1,6 @@
-Crash reports
+The same start for everybody
 
-If the game crashes, the launcher can send us a report by itself. It asks you first, and only one time.
+Every new character now starts with 1000 gold, a sword, a shield, a spear, simple clothes, a horse and some grain. Nobody starts with soldiers. Characters that the server knows already keep what they have.
 
 In Settings you can choose Main or Beta. Beta gets every new version first, and it has its own characters.
 

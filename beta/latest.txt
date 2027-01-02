@@ -1,6 +1,6 @@
 FRONTIER-DOWNLOADS 1
 game 1.5.8
-launcher 1.4.1 FrontierLauncher-1.4.1.exe b054c159f4d3a930fa3624e5010010032cf6fb8b12587835d0a87f40233ee257
-map 0.32.0 FrontierMap-0.32.0.zip ab0741cebc2c6648668c3a01fbd699e6d480f1a08b5115a65ee75fcc9053b394
+launcher 1.4.2 FrontierLauncher-1.4.2.exe d6afab78cc050303630fdb561126c1a8bc508ffd82049f3200f657291458651d
+map 0.33.0 FrontierMap-0.33.0.zip 2eb4212a727a13d1a60b47e7d2af6047494af14e641e259e149e7d06a359f9aa
 battle-game 0.17.0 FrontierBattle-game-0.17.0.zip f80ac10411df1e47d2fd0c62daaf791b725d80b4c4d04b1587d7b6511b6b95f2
 battle-server 0.17.0 FrontierBattle-server-0.17.0.zip f5130c234222baa6e2d25c0ef5deb3600d6d4974a1b03ecf6f3b8a7e5d4175e3
