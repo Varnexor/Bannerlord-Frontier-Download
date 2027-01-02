@@ -1,7 +1,7 @@
-Crash reports
+Frontier accounts
 
-If the game crashes, the launcher can send us a report by itself. It asks you first, and only one time.
+Beta now needs a Frontier account. Press Play, and the launcher shows you how to make one. The first time, you also choose your Steam account. Your character belongs to your account, so you can't lose it with your save.
 
-In Settings you can choose Main or Beta. Beta gets every new version first, and it has its own characters.
+Every new character starts the same: 1000 gold, simple weapons and clothes, a horse and some grain.
 
 This is an alpha. Things will break. If something goes wrong, press Logs, write what you did, and send us the file.
